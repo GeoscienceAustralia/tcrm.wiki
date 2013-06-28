@@ -53,6 +53,13 @@ Install the library::
   cd pypar/
   python setup.py install --user
 
+Running a job
+*************
+
+Submit the job::
+
+  qsub tcrm
+
 
 
 
