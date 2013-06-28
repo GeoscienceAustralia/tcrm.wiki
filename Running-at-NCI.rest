@@ -1,0 +1,61 @@
+TCRM at the NCI
+===============
+
+Here we describe how to run TCRM on one of the machines at the NCI_. TCRM has been successfully run on vayu_ and on raijin_.
+
+Installing TCRM
+---------------
+
+TCRM can be installed by cloning the GitHub repository::
+
+    git clone http://github.com/ga-rams/tcrm.git
+
+Creating a job file
+-------------------
+
+Create a job file called `tcrm` with the following content::
+
+    #!/bin/bash
+    #PBS -q normal
+    #PBS -l walltime=00:45:00,mem=3GB
+    #PBS -l ncpus=64
+    #PBS -j oe
+    
+    NCPUS=${PBS_NCPUS-8}
+    
+    cd ~/tcrm
+    mpirun -n $NCPUS python main.py ~/solomon.ini
+
+
+Raijin
+------
+
+Setting up the environment
+**************************
+
+Load up the latest versions of Python and OpenMPI::
+
+  ~$ module load python/2.7.5
+  ~$ module load openmpi/1.6.3
+
+Check that they are loaded::
+
+  ~$ module list
+  Currently Loaded Modulefiles:
+    1) pbs             2) python/2.7.5    3) openmpi/1.6.3
+
+Download the latest copy of the `pypar` library::
+
+  git clone http://github.com/daleroberts/pypar
+
+Install the library::
+
+  cd pypar/
+  python setup.py install --user
+
+
+
+
+.. _NCI: http://www.nci.org.au/
+.. _vayu: http://nf.nci.org.au/facilities/vayu/hardware.php
+.. _raijin: http://nf.nci.org.au/facilities/fujitsu.php
