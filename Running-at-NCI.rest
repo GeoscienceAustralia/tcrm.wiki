@@ -8,7 +8,7 @@ Installing TCRM
 
 TCRM can be installed by cloning the GitHub repository::
 
-    git clone http://github.com/ga-rams/tcrm
+    git clone http://github.com/GeoscienceAustralia/tcrm
 
 Compile the `C` extensions::
 
