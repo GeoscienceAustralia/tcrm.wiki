@@ -13,7 +13,7 @@ TCRM can be installed by cloning the GitHub repository::
 Compile the `C` extensions::
 
     cd tcrm
-    python Utilities/compile.py
+    python installer/setup.py build_ext -i
 
 Creating a job file
 -------------------
