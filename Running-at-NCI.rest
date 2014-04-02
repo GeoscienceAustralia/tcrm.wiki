@@ -29,7 +29,7 @@ Create a job file called `tcrm` with the following content::
     NCPUS=${PBS_NCPUS-8}
     
     cd ~/tcrm
-    mpirun -n $NCPUS python main.py ~/solomon.ini
+    mpirun -n $NCPUS python tcrm.py -c ~/solomon.ini
 
 
 Raijin
@@ -38,16 +38,19 @@ Raijin
 Setting up the environment
 **************************
 
-Load up the latest versions of Python and OpenMPI::
+Load up the latest versions of Python, OpenMPI and netCDF::
 
-  ~$ module load python/2.7.5
+  ~$ module load python/2.7.6
   ~$ module load openmpi/1.6.3
+  ~$ module load netcdf/4.3.0
+  ~$ module load hdf5/1.8.7
 
 Check that they are loaded::
 
   ~$ module list
   Currently Loaded Modulefiles:
-    1) pbs             2) python/2.7.5    3) openmpi/1.6.3
+    1) pbs             3) python/2.7.6    5) dot                    7) intel-cc/12.1.9.293   9) hdf5/1.8.7
+    2) openmpi/1.6.3   4) netcdf/4.3.0    6) intel-fc/12.1.9.293    8) szip/2.1
 
 Download the latest copy of the `pypar` library::
 
@@ -58,12 +61,22 @@ Install the library::
   cd pypar/
   python setup.py install --user
 
+Download the latest copy of the `netcdf4-python` library::
+
+  git clone https://github.com/Unidata/netcdf4-python
+
+Install the library::
+
+  cd netcdf4-python/
+  python setup.py install --user
+
+
 Running a job
 *************
 
 Submit the job::
 
-  qsub tcrm
+  qsub tcrm 
 
 
 
