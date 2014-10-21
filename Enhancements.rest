@@ -10,7 +10,7 @@ Storage of event sets
 Currently TCRM generates an annual event set for a user-selected number of years. For each annual event set, the tracks and wind fields are stored in a single file (include example wind field image indicating existence of multiple events in a single file). Often, users will be interested in the idea of “what does a 1-in-100-year event look like for my location?” To enable users to interrogate individual events in this manner, each event needs to be stored as a separate entity.  This capability will also allow users to analyse event losses and return period losses in sub-national regions (upon integration with the *HazImp* tool).
 
 Requirements
-~~~~~~~~~~~~
+------------
 
  - Statistical module to calculate date (day-of-year) genesis statistics;
  - Incorporate date information in track generation;
