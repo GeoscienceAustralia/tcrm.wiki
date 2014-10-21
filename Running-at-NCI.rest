@@ -1,7 +1,7 @@
 TCRM at the NCI
 ===============
 
-Here we describe how to run TCRM on one of the machines at the NCI_. TCRM has been successfully run on vayu_ and on raijin_.
+Here we describe how to run TCRM on one of the machines at the NCI_. TCRM has been successfully run on raijin_ with up to 256 cores.
 
 Installing TCRM
 ---------------
