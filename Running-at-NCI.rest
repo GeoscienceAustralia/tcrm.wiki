@@ -29,7 +29,7 @@ Create a job file called `tcrm` with the following content::
     NCPUS=${PBS_NCPUS-8}
     
     cd ~/tcrm
-    mpirun -n $NCPUS python tcrm.py -c ~/solomon.ini
+    mpirun -n $NCPUS python tcrm.py -c ~/example/port_hedland.ini
 
 
 Raijin
