@@ -122,4 +122,4 @@ The tables to be included are:
  - tblHazard: holds details of the hazard data at stations. Fields: stnId, returnPeriod, stnHazard, stnHazardUpper, stnHazardLower, stnLocation, stnScale, stnShape  
  - tblTracks: holds details of the relationship between stations and tracks (mainly details at closest point of approach). Fields: stnId, eventId, eventTrackFile, distClosest, prsClosest, dtClosest .
 
-These structures are indicative only. This is being developed in the `tc-dat` branch. 
+These structures are indicative only. This is being developed in the `tc-dat <https://github.com/GeoscienceAustralia/tcrm/tree/tc-dat>`_ branch. 
