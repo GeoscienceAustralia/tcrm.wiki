@@ -34,7 +34,7 @@ In development in `v2.0 <https://github.com/GeoscienceAustralia/tcrm/tree/v2.0>`
 Configuration interface
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-Permit novice users to interact with the model through a graphical interface. Advanced users would use a command line interface (especially for parallel execution).
+Permit novice users to interact with the model through a graphical interface. Advanced users would use a command line interface (especially for parallel execution). An early prototype has been started (layout, limited functionality), but requires substantial work to become suitable for widespread use.
 
 Requirement
 -----------
