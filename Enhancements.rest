@@ -77,24 +77,11 @@ Status
  - February 2014: Under testing
  - August 2014: Postponed due to lack of resources – installation instructions and requirements.txt file added to repository (for use with ‘pip’ to assist with installing dependencies). 
 
-Integration of site-exposure multipliers
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Currently TCRM assumes the Earth’s surface is flat and featureless. However, landscape strongly influences wind speed – buildings, trees, water bodies and topography greatly reduce or enhance local wind speeds. To accurately represent the winds impacting buildings and infrastructure elements, these local effects must be incorporated. The current approach is to include these effects in an offline process, where the local effects are pre-calculated and stored as site-exposure multipliers. 
-
-Requirements
-------------
-
- - Site-exposure multiplier datasets available for ingestion;
- - Where data is not available, TCRM defaults to constant value;
- - Multipliers are selected based on direction of wind at each grid point;
- - Resolution of wind fields will be at resolution of multipliers;
- - Wind field calculations will need to be transformed to projected coordinate system, or multipliers projected to a geographic coordinate system; 
 
 Integration with *HazImp*
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The Hazard and Risk Infrastructure and Advice Section, Community Safety and Earth Monitoring Division, is developing a software tool to enable users to analyse the impacts of natural hazards, called HazImp. To enable TCRM to evaluate impacts in a seamless manner, the interface between the two systems needs to be designed and built. 
+The Hazard and Risk Infrastructure and Advice Section, Community Safety and Earth Monitoring Division, is developing a software tool to enable users to analyse the impacts of natural hazards, called `HazImp <https://github.com/GeoscienceAustralia/hazimp>`_. To enable TCRM to evaluate impacts in a seamless manner, the interface between the two systems needs to be designed and built. 
 
 Requirements
 ------------
@@ -122,4 +109,18 @@ The tables to be included are:
  - tblHazard: holds details of the hazard data at stations. Fields: stnId, returnPeriod, stnHazard, stnHazardUpper, stnHazardLower, stnLocation, stnScale, stnShape  
  - tblTracks: holds details of the relationship between stations and tracks (mainly details at closest point of approach). Fields: stnId, eventId, eventTrackFile, distClosest, prsClosest, dtClosest .
 
-These structures are indicative only. This is being developed in the `tc-dat <https://github.com/GeoscienceAustralia/tcrm/tree/tc-dat>`_ branch. 
+These structures are indicative only. This is being developed in the `v2.0 <https://github.com/GeoscienceAustralia/tcrm/tree/v2.0>`_ branch. 
+
+Integration of site-exposure multipliers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Currently TCRM assumes the Earth’s surface is flat and featureless. However, landscape strongly influences wind speed – buildings, trees, water bodies and topography greatly reduce or enhance local wind speeds. To accurately represent the winds impacting buildings and infrastructure elements, these local effects must be incorporated. The current approach is to include these effects in an offline process, where the local effects are pre-calculated and stored as site-exposure multipliers. 
+
+Requirements
+------------
+
+ - Site-exposure multiplier datasets available for ingestion: http://dapds00.nci.org.au/thredds/catalog/fj6/multipliers/catalog.html;
+ - Where data is not available, TCRM defaults to constant value;
+ - Multipliers are selected based on direction of wind at each grid point;
+ - Resolution of wind fields will be at resolution of multipliers;
+ - Wind field calculations will need to be transformed to projected coordinate system, or multipliers projected to a geographic coordinate system; 
