@@ -25,6 +25,12 @@ Constraints
 
  - Output wind fields files to be in netCDF format, CF-compliant (version 1.6).
 
+Status
+------
+
+In development in `v2.0 <https://github.com/GeoscienceAustralia/tcrm/tree/v2.0>`_ branch.
+
+
 Configuration interface
 ~~~~~~~~~~~~~~~~~~~~~~~
 
