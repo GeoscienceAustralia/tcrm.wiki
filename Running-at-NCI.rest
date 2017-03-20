@@ -15,6 +15,10 @@ Compile the `C` extensions::
     cd tcrm
     python installer/setup.py build_ext -i
 
+Install the required python modules locally::
+
+    pip -v install -r requirements.txt --user
+
 Creating a job file
 -------------------
 
