@@ -1,0 +1,4 @@
+To look for a variable name (or other) in any TCRM file::
+
+    find . -name "*.py" -type f -print0 | xargs -0 grep "search_term"
+
