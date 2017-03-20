@@ -15,26 +15,6 @@ Compile the `C` extensions::
     cd tcrm
     python installer/setup.py build_ext -i
 
-Install the required python modules locally::
-
-    pip -v install -r requirements.txt --user
-
-Creating a job file
--------------------
-
-Create a job file called `tcrm` with the following content::
-
-    #!/bin/bash
-    #PBS -q normal
-    #PBS -l walltime=00:45:00,mem=3GB
-    #PBS -l ncpus=64
-    #PBS -j oe
-    
-    NCPUS=${PBS_NCPUS-8}
-    
-    cd ~/tcrm
-    mpirun -n $NCPUS python tcrm.py -c ./example/port_hedland.ini
-
 
 Raijin
 ------
@@ -60,16 +40,44 @@ Check that they are loaded::
   4) intel-cc/12.1.9.293     9) szip/2.1
   5) openmpi/1.6.3          10) hdf5/1.8.7
 
+Build a local copy of the `netcdf4-python` library. 
+Install netcdf4-python either using pip::
+    pip install netCDF4 --user
+    
+Or by building the latest copy of the `netcdf4-python` library::
 
-Download the latest copy of the `netcdf4-python` library::
+   git clone https://github.com/Unidata/netcdf4-python
+   cd netcdf4-python/
+   python setup.py install --user
 
-  git clone https://github.com/Unidata/netcdf4-python
+Install the remaining required python modules locally::
 
-Install the library::
+    pip -v install -r requirements.txt --user
 
-  cd netcdf4-python/
-  python setup.py install --user
 
+Creating a job file
+-------------------
+
+Create a job file called `tcrm` with the following content::
+
+    #!/bin/bash
+    #PBS -q normal
+    #PBS -l walltime=00:45:00,mem=3GB
+    #PBS -l ncpus=64
+    #PBS -j oe
+    
+    module purge
+    module load openmpi/1.8.4
+    module load python/2.7.6
+    module load python/2.7.6-matplotlib
+    module load pypar/26Feb15-2.7.6-1.8.4
+    module load geos
+    module load gdal/1.11.1-python
+
+    NCPUS=${PBS_NCPUS-8}
+    
+    cd ~/tcrm
+    mpirun -n $NCPUS python tcrm.py -c ./example/port_hedland.ini
 
 Running a job
 *************
