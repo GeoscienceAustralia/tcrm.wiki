@@ -54,6 +54,17 @@ Install the remaining required python modules locally::
 
     pip -v install -r requirements.txt --user
 
+Install matplotlib Basemap
+**************************
+
+Download basemap tar-ball_ and unpack in a tmp directory on NCI::
+
+    tar -xzvf basemap-1.0.7.tar.gz
+    cd basemap-1.0.7
+    export GEOS_DIR=$GEOS_ROOT
+    cc=gcc python setup.py build
+    python setup.py install --user
+
 
 Creating a job file
 -------------------
@@ -92,3 +103,4 @@ Submit the job::
 .. _NCI: http://www.nci.org.au/
 .. _vayu: http://nf.nci.org.au/facilities/vayu/hardware.php
 .. _raijin: http://nf.nci.org.au/facilities/fujitsu.php
+.. _tar-ball: https://sourceforge.net/projects/matplotlib/files/matplotlib-toolkits/
