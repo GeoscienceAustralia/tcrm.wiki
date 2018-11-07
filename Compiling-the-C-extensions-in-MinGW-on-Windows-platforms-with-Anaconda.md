@@ -19,7 +19,7 @@ This note is for those using Python 2.7, which may be superseded in the future.
 
 `gendef python27.dll`
 
-This will create a file `python27.def`. Alternative tools to do this are called `dumpbin` and `pexports.exe` (no links provided, since I didn't have to use them.
+This will create a file `python27.def`. Alternative tools to do this are called `dumpbin` and `pexports.exe` (no links provided, since I didn't have to use them).
 
 5. Use the `dlltool`, supplied with MinGW, to create the required library file:
 
@@ -40,3 +40,6 @@ You should now have a `Utilities/KPDF.pyd` file.
 ### References:
 1. https://eli.thegreenplace.net/2008/06/28/compiling-python-extensions-with-distutils-and-mingw
 2. https://anaconda.org/anaconda/mingw
+
+Craig Arthur
+November 2018
