@@ -104,7 +104,9 @@ t = Track(data)
 print(t.CentralPressure)
 ```
 
-will print the central pressure data for the track
+will print the central pressure data for the track.
+
+### Functions for reading track data
 
 The [`ncReadTrackData`](https://github.com/GeoscienceAustralia/tcrm/blob/880b059d4cdfbc0e7126d0ab5e880857c023c1a7/Utilities/track.py#L177) function allows users to read a netcdf track file into a collection of `Track` objects. 
 
