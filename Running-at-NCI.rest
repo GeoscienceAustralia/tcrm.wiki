@@ -24,7 +24,7 @@ Setting up the environment
 
 Load up the latest versions of Python, OpenMPI and netCDF::
 
-  ~$ module load python/2.7.6
+  ~$ module load python/2.7.15
   ~$ module load openmpi/1.6.3
   ~$ module load netcdf/4.3.0
   ~$ module load hdf5/1.8.7
@@ -34,7 +34,7 @@ Check that they are loaded::
 
   ~$ module list
   Currently Loaded Modulefiles:
-  1) pbs                     6) python/2.7.6
+  1) pbs                     6) python/2.7.15
   2) dot                     7) netcdf/4.3.0
   3) intel-fc/12.1.9.293     8) pypar/30May-2.7.6-1.8
   4) intel-cc/12.1.9.293     9) szip/2.1
