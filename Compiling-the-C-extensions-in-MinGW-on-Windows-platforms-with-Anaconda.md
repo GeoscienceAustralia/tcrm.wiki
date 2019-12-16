@@ -1,3 +1,7 @@
+**_DEPRECATED December 2019_**
+
+The C extensions are no longer used in the `py3` branch, so this is no longer required. It is retained for guidance for those users still using V2.1 or older, and general reference (I've seen a lot of hits to this page, so must be of some use to someone!)
+
 # Background
 
 When I moved to using Anaconda on my Windows machine, I had problems compiling the C extensions (`Utilities.KPDF`, `Utilities.Cmap`, `Utilities.CStat` and `Utilities.akima`). Previously, I'd used the MinGW gcc compiler without too many issues, and it's on this that I based the setup script (`installer/setup.py` and `installer/setup.cfg`). The extensions compiled using the setup script would not report an error when compiling, but when imported returned the following error:
